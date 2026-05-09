@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <title>For-Mat | Matematik Forumu</title>
+</head>
+<body>
+    <header>
+        <div class="nav-container">
+            <a href="index.html" class="logo">For-Mat</a>
+            <nav class="nav-links">
+                <a href="index.html" class="btn-outline">🏠 Akış</a>
+                <a href="gonder.html" class="btn-primary">+ Blog Yaz</a>
+            </nav>
+        </div>
+    </header>
+
+    <div class="main-layout" style="display: flex; max-width: 1000px; margin: 20px auto; gap: 20px; padding: 0 20px;">
+        <main class="feed" style="flex: 1;">
+            <div class="card" style="border-left: 5px solid #b92b27; cursor: default !important;">
+                <small style="color: #b92b27; font-weight: bold;">Hakkımızda</small>
+                <h2>For-Mat Nedir?</h2>
+                <p><strong>For-Mat</strong> ismi, <strong>Forum</strong> ve <strong>Matematik</strong> kelimelerinin birleşiminden gelmektedir. Amacımız sayıların sıkıcı dünyasından çıkıp, matematiğin eğlenceli yanlarını keşfetmek.</p>
+            </div>
+
+            <div class="card" onclick="handleCardClick(event, this)">
+                <div class="author-info" style="font-size: 13px; color: #636466; margin-bottom: 5px;">✍️ Bir Öğrencinin Kaleminden</div>
+                <h2>Siyah Beyaz Sayılardan Renkli Dünyalara</h2>
+                <p>Eskiden matematik benim için sadece siyah bir tahtada beyaz tebeşirle yazılan, asla bitmek bilmeyen formüller yığınıydı. Sınav kağıdındaki o X’leri bulmaya çalışırken, 'Gerçek hayatta bu benim ne işime yarayacak ki?' diye düşünürdüm.</p>
+
+                <p>Her şey bir gün kendi bilgisayarımı toplamak ve bir simülasyonda hidrolik sistemlerin nasıl çalıştığını anlamaya çalışmamla değişti. O gün anladım ki; o nefret ettiğim açılar ve oranlar aslında mekanik bir kolun nasıl hareket edeceğini belirleyen gizli bir dilmiş.</p>
+
+                <p>Matematiği sevmeye başladım çünkü artık onu bir ödev olarak değil, dünyayı kontrol etmemi sağlayan bir süper güç olarak görüyordum.</p>
+                <div class="like-section">
+                    <button class="like-btn" onclick="handleLike(event, 'post1')">❤️ <span id="count-post1">0</span> Beğeni</button>
+                </div>
+            </div>
+
+            <div class="card" onclick="handleCardClick(event, this)">
+                <div class="author-info" style="font-size: 13px; color: #636466; margin-bottom: 8px;">✍️ Evrenin Geometrisi</div>
+                <h2>Pi Sayısı: Sonsuzluğa Uzanan Bir Yolculuk</h2>
+                <p>Matematik derslerinde karşımıza çıkan en meşhur sabit kuşkusuz π (Pi) sayısıdır. Çoğumuz onu 3,14 olarak yuvarlayıp geçsek de, aslında o sonu gelmeyen ve kendini asla tekrar etmeyen devasa bir gizemdir. Pi, bir çemberin çevresinin çapına olan sabit oranıdır; yani evrendeki en küçük atomdan en devasa galaksiye kadar her türlü dairesel yapıda bu sayı gizlidir.</p>
+
+    <p>Antik Babil’den Mısır’a, Arşimet’ten modern süper bilgisayarlara kadar insanlık binlerce yıldır bu sayının basamaklarını kovalamıştır. Bugün bilgisayarlar Pi'nin trilyonlarca basamağını hesaplayabiliyor. Peki bu ne işe yarıyor? Sadece bir rekor mu? Kesinlikle hayır! NASA, gezegenler arası yörünge hesaplamalarında Pi'yi kullanırken sadece 15-16 basamak kullanarak hata payını bir saç teli kadar küçültebiliyor. Eğer Pi'nin tam değerini bilmeseydik, bugün ne GPS sistemlerimiz doğru çalışırdı ne de mühendislik harikası köprülerimiz ayakta kalırdı.</p>
+
+    <p>İlginç bir bilgi daha: Pi sayısının içinde doğum tarihinizden telefon numaranıza kadar her türlü sayı dizisi bir yerlerde mutlaka geçer. Çünkü o "irrasyonel" bir sayıdır; yani sonsuza kadar gider ve içinde her türlü kombinasyonu barındırır. Matematikçiler hala bu sayının içinde bir düzen olup olmadığını araştırıyor. Belki de evrenin tüm sırları 3,14 ile başlayan bu sonsuz dizinin içinde bir yerde gizlidir.</p>
+                <div class="like-section">
+                    <button class="like-btn" onclick="handleLike(event, 'post2')">❤️ <span id="count-post2">0</span> Beğeni</button>
+                </div>
+            </div>
+
+            <div class="card" onclick="handleCardClick(event, this)">
+                <div class="author-info" style="font-size: 13px; color: #636466; margin-bottom: 8px;">✍️ Siber Matematikçi</div>
+                <h2>Asal Sayılar: İnterneti Koruyan Görünmez Duvarlar</h2>
+                <p>Okulda öğrendiğimiz "sadece 1'e ve kendisine bölünebilen sayılar" tanımı, asal sayıların ne kadar güçlü olduğunu anlatmakta biraz yetersiz kalıyor. Asal sayılar aslında matematiğin "atomlarıdır". Diğer tüm sayılar, asal sayıların çarpımıyla oluşur. Ama onları asıl önemli kılan şey, modern dünyanın dijital güvenliğini, yani şifreleme teknolojilerini ayakta tutmalarıdır.</p>
+
+    <p>Bugün Steam hesabınıza girerken veya internetten alışveriş yaparken verileriniz RSA algoritmasıyla korunur. Bu algoritma, iki tane devasa (yüzlerce basamaklı) asal sayının çarpılmasına dayanır. Bilgisayarlar için iki sayıyı çarpmak milisaniyeler sürer; ancak ortaya çıkan o devasa sayıyı tekrar asal çarpanlarına ayırmak, bugünkü en güçlü süper bilgisayarlar için bile binlerce yıl sürebilir. İşte bu matematiksel imkansızlık, sizin verilerinizin çalınmasını engelleyen asıl şeydir.</p>
+
+    <p>Asal sayıların dağılımı hala büyük bir gizemdir. Matematikçiler yüzyıllardır bu sayıların bir kurala göre mi dizildiğini yoksa tamamen rastgele mi olduğunu bulmaya çalışıyor. Riemann Hipotezi gibi çözülememiş en büyük matematik problemlerinden biri de bu konuyla ilgilidir. Kısacası, o "yalnız" asal sayılar olmasaydı, bugün dijital dünyada ne gizlilikten ne de güvenlikten bahsedebilirdik.</p>
+                <div class="like-section">
+                    <button class="like-btn" onclick="handleLike(event, 'post3')">❤️ <span id="count-post3">0</span> Beğeni</button>
+                </div>
+            </div>
+        </main>
+
+        <aside class="right-panel" style="width: 300px;">
+            <div class="sidebar-box" style="background: white; padding: 20px; border-radius: 8px; border: 1px solid #dee0e1;">
+                <h4>📢 Duyurular</h4>
+                <p style="font-size: 13px; color: #636466;">2026 İOKBS soru kitapçıkları ve cevap anahtarları yayımlandı. İncelemek için 
+
+        <a href="https://odsgm.meb.gov.tr/www/ilkogretim-ve-ortaogretim-kurumlari-bursluluk-sinavi-iokbs-2026-soru-kitapciklari-ve-cevap-anahtarlari-yayimlandi/icerik/1615/tr" target="_blank" style="color: var(--quora-red); text-decoration: underline; font-weight: bold;">tıklayınız</a>.</p>
+                <hr style="border: 0; border-top: 1px solid #eee; margin: 15px 0;">
+                <h4>🏆 Haftanın Yazarı</h4>
+                <p style="font-size: 14px; font-weight: bold;">@Evrenin Geometrisi</p>
+            </div>
+        </aside>
+    </div>
+
+    <div id="blogModal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn" onclick="closeModal()">&times;</span>
+            <div id="modalBody"></div>
+            <div class="comment-section">
+                <h4>Yorum Yap</h4>
+                <input type="text" id="commenterName" class="comment-input" placeholder="Adınız Soyadınız">
+                <textarea id="commentText" class="comment-input" rows="3" placeholder="Düşüncelerini paylaş..."></textarea>
+                <button onclick="addComment()" class="modal-submit-btn">Gönder</button>
+                <div class="comment-list" id="commentList"></div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+    // Sayfa açıldığında verileri yükle
+    window.onload = function() {
+        loadComments();
+        loadLikes();
+    };
+
+    // Kart tıklama fonksiyonu (Beğeni butonuna basınca modal açılmasın diye 'event' ekledik)
+    function handleCardClick(event, cardElement) {
+        // Eğer tıklanan şey bir buton ise modalı açma
+        if (event.target.tagName === 'BUTTON' || event.target.closest('button')) return;
+
+        const title = cardElement.querySelector('h2').innerText;
+        const paragraphs = cardElement.querySelectorAll('p');
+        let fullContent = `<h2>${title}</h2>`;
+        paragraphs.forEach(p => fullContent += `<p>${p.innerText}</p>`);
+        
+        openModal(fullContent);
+    }
+
+    function openModal(content) {
+        document.getElementById('modalBody').innerHTML = content;
+        document.getElementById('blogModal').style.display = "block";
+        document.body.style.overflow = "hidden";
+    }
+
+    function closeModal() {
+        document.getElementById('blogModal').style.display = "none";
+        document.body.style.overflow = "auto";
+    }
+
+    // Beğeni fonksiyonu (event.stopPropagation ile kart tıklamasını durduruyoruz)
+    function handleLike(event, postId) {
+        event.stopPropagation(); 
+        let likes = localStorage.getItem('likes-' + postId) || 0;
+        likes = parseInt(likes) + 1;
+        localStorage.setItem('likes-' + postId, likes);
+        document.getElementById('count-' + postId).innerText = likes;
+    }
+
+    function loadLikes() {
+        ['post1', 'post2', 'post3'].forEach(id => {
+            const count = localStorage.getItem('likes-' + id) || 0;
+            const element = document.getElementById('count-' + id);
+            if (element) element.innerText = count;
+        });
+    }
+
+    function addComment() {
+        const name = document.getElementById('commenterName').value;
+        const text = document.getElementById('commentText').value;
+        
+        if(name && text) {
+            const commentData = { name: name, text: text, date: new Date().toLocaleString() };
+            let comments = JSON.parse(localStorage.getItem('myComments')) || [];
+            comments.push(commentData);
+            localStorage.setItem('myComments', JSON.stringify(comments));
+            displayComment(commentData);
+
+            document.getElementById('commenterName').value = '';
+            document.getElementById('commentText').value = '';
+        }
+    }
+
+    function loadComments() {
+        const list = document.getElementById('commentList');
+        list.innerHTML = '';
+        let comments = JSON.parse(localStorage.getItem('myComments')) || [];
+        comments.forEach(c => displayComment(c));
+    }
+
+    function displayComment(c) {
+        const list = document.getElementById('commentList');
+        const item = document.createElement('div');
+        item.className = 'comment-item';
+        item.innerHTML = `<strong>${c.name}</strong>: ${c.text} <br><small style="color:#888">${c.date}</small>`;
+        list.prepend(item);
+    }
+
+    window.onclick = function(event) {
+        if (event.target == document.getElementById('blogModal')) closeModal();
+    }
+    </script>
+</body>
+</html>

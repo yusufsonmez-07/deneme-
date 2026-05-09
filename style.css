@@ -1,0 +1,192 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+:root {
+    --quora-red: #b92b27;
+    --bg-gray: #f1f2f2;
+    --border-color: #dee0e1;
+    --text-main: #282829;
+    --text-dark: #1a1a1b;
+    --text-muted: #636466;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: var(--bg-gray);
+    color: var(--text-main);
+    line-height: 1.6;
+}
+
+header {
+    background: white;
+    border-bottom: 1px solid var(--border-color);
+    padding: 10px 0;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.nav-container {
+    max-width: 1000px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 20px;
+}
+
+.logo {
+    color: var(--quora-red);
+    font-size: 24px;
+    font-weight: 800;
+    text-decoration: none;
+}
+
+.main-layout {
+    display: grid;
+    grid-template-columns: 220px 1fr; 
+    gap: 30px;
+    max-width: 1100px;
+    margin: 25px auto;
+    padding: 0 20px;
+}
+
+.card {
+    background: white;
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    padding: 15px 20px;
+    margin-bottom: 15px;
+    cursor: pointer; /* Karta tıklanabileceğini belli eder */
+}
+
+/* --- MOBİL AYARLAR --- */
+@media (max-width: 800px) {
+    .main-layout { grid-template-columns: 1fr; }
+    .sidebar, .right-panel { display: none; }
+} 
+
+.btn-primary {
+    display: inline-block !important; /* Görünürlüğü zorla */
+    background-color: #b92b27 !important; /* Kırmızı renk */
+    color: white !important; /* Beyaz yazı */
+    padding: 8px 15px !important; /* Boşluk */
+    border-radius: 20px !important; /* Yuvarlak köşeler */
+    text-decoration: none !important; /* Alt çizgiyi kaldır */
+    font-weight: bold !important; /* Kalın yazı */
+}
+
+/* --- MODAL (PENCERE) AYARLARI (Medya sorgusunun dışında olmalı) --- */
+.modal {
+    display: none; 
+    position: fixed; 
+    z-index: 9999; 
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0,0,0,0.8); 
+    overflow-y: auto; 
+}
+
+.modal-content {
+    background-color: #fff;
+    margin: 50px auto;
+    padding: 30px;
+    border-radius: 12px;
+    width: 90%;
+    max-width: 600px;
+    position: relative;
+}
+
+.close-btn {
+    position: absolute;
+    right: 20px;
+    top: 15px;
+    font-size: 30px;
+    cursor: pointer;
+}
+
+
+.comment-input {
+    width: 100%;
+    margin-bottom: 10px;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+} 
+
+.modal-submit-btn {
+    background-color: #b92b27;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+    width: 100%;
+    margin-top: 10px;
+    display: block !important;
+    transition: background 0.3s;
+}
+
+.modal-submit-btn:hover {
+    background-color: #9b2421;
+}
+}
+
+/* style.css dosyasının EN ALTINA, tüm parantezlerin dışına yapıştır */
+
+header .nav-links a.btn-primary {
+    display: inline-block !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+    background-color: #b92b27 !important; /* Quora Kırmızısı */
+    color: #ffffff !important; /* Kar beyazı yazı */
+    padding: 10px 20px !important;
+    border-radius: 20px !important;
+    text-decoration: none !important;
+    font-weight: 700 !important;
+    margin-left: 15px !important;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.2) !important;
+    border: none !important;
+}
+
+/* Üstüne gelince rengi hafif değişsin */
+header .nav-links a.btn-primary:hover {
+    background-color: #9b2421 !important;
+    color: #ffffff !important;
+}
+
+/* Menüdeki butonların arasını açan flex yapısı */
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 15px; /* Butonların arasındaki boşluk */
+}
+
+/* Akış Butonu - Kırmızı Çerçeveli */
+.btn-outline {
+    color: var(--quora-red) !important;
+    border: 2px solid var(--quora-red) !important;
+    padding: 7px 18px !important;
+    border-radius: 20px !important;
+    text-decoration: none !important;
+    font-weight: bold !important;
+    font-size: 14px;
+    transition: all 0.3s ease;
+    display: flex;
+    align-items: center;
+}
+
+/* Akış butonuna mouse ile gelince içi dolsun (opsiyonel ama şık durur) */
+.btn-outline:hover {
+    background-color: var(--quora-red);
+    color: white !important;
+}
+
+/* Blog Yaz butonu için de padding'i eşitleyelim ki aynı boyda olsunlar */
+.btn-primary {
+    padding: 9px 18px !important; /* Çerçeveli butonla hizalanması için */
+}
